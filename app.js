@@ -131,7 +131,7 @@
   atlas.addEventListener('click', function (e) {
     var b = atlas.getBoundingClientRect(); mx = e.clientX - b.left; my = e.clientY - b.top;
     var d = pick(); if (!d) return;
-    if (d.url) window.open(d.url, '_blank', 'noopener');
+    if (d.url) { window.open(d.url, '_blank', 'noopener'); document.dispatchEvent(new CustomEvent('did', { detail: d.id })); }
     else document.getElementById(d.id === 'enclave' ? 'enclave' : 'row-' + d.id).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
   });
 
