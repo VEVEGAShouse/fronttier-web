@@ -30,11 +30,11 @@
   <header class="top">
     <a class="mark" href="/" aria-label="FRONTTIER">FRONTTIER</a>
     <span class="mono top__mid">Atlas · 9 territories</span>
-    <a class="mono" href="mailto:admin@fronttier.io">Contact</a>
+    <a class="mono" href="mailto:admin@fronttier.io" data-do="write">Contact</a>
   </header>
 
   <!-- I. the atlas -->
-  <section class="atlas" id="atlas" aria-label="Atlas of territories">
+  <section class="atlas" id="atlas" data-at="atlas" aria-label="Atlas of territories">
     <canvas id="map" aria-hidden="true"></canvas>
     <div class="callout" id="callout" hidden>
       <span class="mono callout__n" id="cN"></span>
@@ -51,7 +51,7 @@
   </section>
 
   <!-- II. the enclave -->
-  <section class="enclave" id="enclave" aria-labelledby="encT">
+  <section class="enclave" id="enclave" data-at="enclave" aria-labelledby="encT">
     <div class="enclave__map"><canvas id="encMap" aria-hidden="true"></canvas></div>
     <div class="enclave__text">
       <p class="mono enclave__k rv"><i></i>T—00 · Prototype · Sealed</p>
@@ -63,41 +63,42 @@
   </section>
 
   <!-- III. the register -->
-  <section class="reg" aria-labelledby="regT">
+  <section class="reg" data-at="register" aria-labelledby="regT">
     <div class="reg__head rv">
       <h2 class="mono" id="regT">The register</h2>
       <span class="mono">Territory</span><span class="mono">Kind</span><span class="mono">Year</span><span class="mono">Access</span>
     </div>
     <ol class="reg__list" id="reg">
       <li class="row" id="row-enclave"><a href="#enclave"><span class="mono row__n">T—00</span><span class="row__name">Enclave<span class="row__line">A sovereign territory inside another.</span></span><span class="mono row__kind">Prototype</span><span class="mono row__year">2025 —</span><span class="mono row__acc">Sealed</span><canvas></canvas></a></li>
-      <li class="row is-open" id="row-vcc"><a href="https://vcchallenge.com" target="_blank" rel="noopener"><span class="mono row__n">T—01</span><span class="row__name">VC Challenge<span class="row__line">An accelerator for around 100 Nordic fund managers.</span></span><span class="mono row__kind">Programme</span><span class="mono row__year">2020 — 24</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
-      <li class="row is-open" id="row-hot"><a href="https://vevegas.com" target="_blank" rel="noopener"><span class="mono row__n">T—02</span><span class="row__name">House of Thought<span class="row__line">Where Virginia E. Vegas thinks out loud.</span></span><span class="mono row__kind">Essays</span><span class="mono row__year">Ongoing</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
-      <li class="row is-open" id="row-eur"><a href="https://europeism.com" target="_blank" rel="noopener"><span class="mono row__n">T—03</span><span class="row__name">Europeism<span class="row__line">Re-thinking the idea of Europe, one draft at a time.</span></span><span class="mono row__kind">Concept</span><span class="mono row__year">2026</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
-      <li class="row is-open" id="row-ocean"><a href="https://www.norden.org/en/publication/nordic-ocean-opportunity" target="_blank" rel="noopener"><span class="mono row__n">T—04</span><span class="row__name">The Nordic Ocean Opportunity<span class="row__line">The investment thesis for the Nordic Ocean Economy, built on the FRONTTIER framework.</span></span><span class="mono row__kind">Report · Norden</span><span class="mono row__year">2025</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
-      <li class="row is-open" id="row-health"><a href="https://www.norden.org/en/publication/investor-approaches-and-perspectives-nordic-health-tech" target="_blank" rel="noopener"><span class="mono row__n">T—05</span><span class="row__name">Nordic Health Tech<span class="row__line">Investor approaches and perspectives: why capital hesitates, and how to close the gap.</span></span><span class="mono row__kind">Report · Norden</span><span class="mono row__year">2023</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
+      <li class="row is-open" id="row-vcc"><a data-do="vcc" href="https://vcchallenge.com" target="_blank" rel="noopener"><span class="mono row__n">T—01</span><span class="row__name">VC Challenge<span class="row__line">An accelerator for around 100 Nordic fund managers.</span></span><span class="mono row__kind">Programme</span><span class="mono row__year">2020 — 24</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
+      <li class="row is-open" id="row-hot"><a data-do="hot" href="https://vevegas.com" target="_blank" rel="noopener"><span class="mono row__n">T—02</span><span class="row__name">House of Thought<span class="row__line">Where Virginia E. Vegas thinks out loud.</span></span><span class="mono row__kind">Essays</span><span class="mono row__year">Ongoing</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
+      <li class="row is-open" id="row-eur"><a data-do="eur" href="https://europeism.com" target="_blank" rel="noopener"><span class="mono row__n">T—03</span><span class="row__name">Europeism<span class="row__line">Re-thinking the idea of Europe, one draft at a time.</span></span><span class="mono row__kind">Concept</span><span class="mono row__year">2026</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
+      <li class="row is-open" id="row-ocean"><a data-do="ocean" href="https://www.norden.org/en/publication/nordic-ocean-opportunity" target="_blank" rel="noopener"><span class="mono row__n">T—04</span><span class="row__name">The Nordic Ocean Opportunity<span class="row__line">The investment thesis for the Nordic Ocean Economy, built on the FRONTTIER framework.</span></span><span class="mono row__kind">Report · Norden</span><span class="mono row__year">2025</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
+      <li class="row is-open" id="row-health"><a data-do="health" href="https://www.norden.org/en/publication/investor-approaches-and-perspectives-nordic-health-tech" target="_blank" rel="noopener"><span class="mono row__n">T—05</span><span class="row__name">Nordic Health Tech<span class="row__line">Investor approaches and perspectives: why capital hesitates, and how to close the gap.</span></span><span class="mono row__kind">Report · Norden</span><span class="mono row__year">2023</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
       <li class="row" id="row-green"><a href="#enclave"><span class="mono row__n">T—06</span><span class="row__name">The Greenland Opportunity<span class="row__line">An investment thesis for Greenland.</span></span><span class="mono row__kind">Investment thesis</span><span class="mono row__year">—</span><span class="mono row__acc">Sealed</span><canvas></canvas></a></li>
-      <li class="row is-open" id="row-arctic"><a href="https://arctic-onomics.com" target="_blank" rel="noopener"><span class="mono row__n">T—07</span><span class="row__name">Arcticonomics<span class="row__line">When the world breaks, the Arctic wins.</span></span><span class="mono row__kind">Theory</span><span class="mono row__year">2025</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
+      <li class="row is-open" id="row-arctic"><a data-do="arctic" href="https://arctic-onomics.com" target="_blank" rel="noopener"><span class="mono row__n">T—07</span><span class="row__name">Arcticonomics<span class="row__line">When the world breaks, the Arctic wins.</span></span><span class="mono row__kind">Theory</span><span class="mono row__year">2025</span><span class="mono row__acc">Open ↗</span><canvas></canvas></a></li>
       <li class="row" id="row-returns"><a href="#enclave"><span class="mono row__n">T—08</span><span class="row__name">Nordic Re:turns<span class="row__line">Returns from the efficient use of resources.</span></span><span class="mono row__kind">Concept</span><span class="mono row__year">—</span><span class="mono row__acc">Sealed</span><canvas></canvas></a></li>
     </ol>
   </section>
 
   <!-- IV. the unmapped -->
-  <section class="close" id="close" aria-labelledby="closeT">
+  <section class="close" id="close" data-at="unmapped" aria-labelledby="closeT">
     <canvas id="closeMap" aria-hidden="true"></canvas>
     <div class="close__text">
       <p class="mono close__k rv">T—09 · Unmapped</p>
       <h2 class="close__t rv" id="closeT">Every frontier<br>starts as a rumour.</h2>
       <p class="close__s rv">The next territory is not on the map yet.</p>
-      <a class="close__mail rv" href="mailto:admin@fronttier.io"><span class="close__lab mono">Bring it</span>admin@fronttier.io <i>→</i></a>
+      <a class="close__mail rv" href="mailto:admin@fronttier.io" data-do="write"><span class="close__lab mono">Bring it</span>admin@fronttier.io <i>→</i></a>
     </div>
     <footer class="foot mono">
       <span>FRONTTIER AS · Norway</span>
       <span>Mapped by Virginia E. Vegas</span>
-      <a href="https://www.linkedin.com/company/the-fronttier/" rel="me">LinkedIn ↗</a>
+      <a href="https://www.linkedin.com/company/the-fronttier/" rel="me" data-do="linkedin">LinkedIn ↗</a>
       <span>© <span id="year">2026</span></span>
     </footer>
   </section>
 
-  <script src="app.js?v=5" defer></script>
+  <script src="app.js?v=6" defer></script>
+  <script src="door.js?v=1" defer></script>
 </body>
 </html>

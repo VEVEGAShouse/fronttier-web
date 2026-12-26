@@ -82,7 +82,7 @@ Una frase grande enlazada a un mailto a admin@fronttier.io: **Explore the new fr
 - Los números (300+ clientes, 50+ expertos, etc.). **No se publican cifras.**
 - El teléfono y la dirección completa de Spaces.
 - El menú hamburguesa, «All projects», «Why FRONTTIER?» y la frase «Don't be left behind».
-- El banner de cookies y la política de privacidad: **no hay analítica ni cookies**, así que no hacen falta. Si en el futuro se añade analítica, que sea sin cookies.
+- El banner de cookies y la política de privacidad: **no hay cookies**, así que no hacen falta. Desde el 27 de diciembre de 2026 hay un contador propio, sin cookies (`door.js`).
 - El enlace a X/Twitter y a Instagram, salvo que Virginia diga lo contrario.
 
 ## 5. Dirección visual
